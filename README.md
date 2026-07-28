@@ -5,6 +5,8 @@ A flutter library to manager your web cookies for Android (API level 9+) and iOS
 
 The cookies stores and retrieves using the [httpCookieStore](https://developer.apple.com/documentation/webkit/wkwebsitedatastore/2881956-httpcookiestore) for iOS and [CookieManager](https://developer.android.com/reference/android/webkit/CookieManager) for Android.
 
+**NOTE: I am no longer maintaining this fork, recent flutter webview ships its own cookie manager which recently got its own implementation of `getCookies()` - [see #10833](https://github.com/flutter/packages/pull/10833)**
+
 ## Get started iOS
 Set minimum version for iOS to 11.0
 
